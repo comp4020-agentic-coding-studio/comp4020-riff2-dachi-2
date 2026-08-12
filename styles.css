@@ -233,7 +233,7 @@ h3 {
   margin-top: 0;
 }
 
-.card .tag {
+.tag {
   display: inline-block;
   font-size: 0.75rem;
   text-transform: uppercase;
@@ -280,6 +280,82 @@ pre {
   padding: 1rem 1.25rem;
   border-radius: var(--radius);
   overflow-x: auto;
+}
+
+/* quick tasks — real commands to copy and run */
+
+.quick-task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.quick-task {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.quick-task h3 {
+  margin: 0;
+}
+
+.quick-task-note {
+  margin: 0;
+  font-style: italic;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.command-block {
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.command-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  background: var(--color-code-bg);
+  padding: 0.5rem 0.5rem 0;
+}
+
+.command-block pre {
+  margin: 0;
+  border-radius: 0;
+}
+
+.copy-button {
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  padding: 0.3rem 0.65rem;
+  border-radius: 0.35rem;
+  border: 1px solid rgb(255 255 255 / 25%);
+  background: rgb(255 255 255 / 8%);
+  color: var(--color-code-text);
+  cursor: pointer;
+}
+
+.copy-button:hover {
+  background: rgb(255 255 255 / 18%);
+}
+
+.copy-button:focus-visible {
+  outline: 2px solid var(--color-accent-contrast);
+  outline-offset: 2px;
+}
+
+.copy-button.copied {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-accent-contrast);
 }
 
 :not(pre) > code {

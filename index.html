@@ -47,6 +47,74 @@
         </div>
       </section>
 
+      <section aria-labelledby="tasks-heading" class="quick-tasks">
+        <div class="wrap">
+          <h2 id="tasks-heading">What do you want to do?</h2>
+          <p class="section-intro">
+            Start with a common task. Copy the command, replace the filename, and run it.
+          </p>
+          <div class="quick-task-grid">
+            <article class="quick-task">
+              <span class="tag">MOV → MP4</span>
+              <h3>Convert a video</h3>
+              <div class="command-block">
+                <div class="command-toolbar">
+                  <button
+                    type="button"
+                    class="copy-button"
+                    aria-live="polite"
+                    data-command="ffmpeg -i input.mov output.mp4"
+                    aria-label="Copy command: ffmpeg -i input.mov output.mp4"
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre tabindex="0"><code>ffmpeg -i input.mov output.mp4</code></pre>
+              </div>
+              <p class="quick-task-note">Make a video easier to play and share.</p>
+            </article>
+            <article class="quick-task">
+              <span class="tag">Video → MP3</span>
+              <h3>Extract audio</h3>
+              <div class="command-block">
+                <div class="command-toolbar">
+                  <button
+                    type="button"
+                    class="copy-button"
+                    aria-live="polite"
+                    data-command="ffmpeg -i input.mp4 -vn output.mp3"
+                    aria-label="Copy command: ffmpeg -i input.mp4 -vn output.mp3"
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre tabindex="0"><code>ffmpeg -i input.mp4 -vn output.mp3</code></pre>
+              </div>
+              <p class="quick-task-note">Keep the audio. Remove the video.</p>
+            </article>
+            <article class="quick-task">
+              <span class="tag">Keep 10 seconds</span>
+              <h3>Trim a clip</h3>
+              <div class="command-block">
+                <div class="command-toolbar">
+                  <button
+                    type="button"
+                    class="copy-button"
+                    aria-live="polite"
+                    data-command="ffmpeg -ss 00:00:10 -i input.mp4 -t 00:00:10 clip.mp4"
+                    aria-label="Copy command: ffmpeg -ss 00:00:10 -i input.mp4 -t 00:00:10 clip.mp4"
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre tabindex="0"><code>ffmpeg -ss 00:00:10 -i input.mp4 -t 00:00:10 clip.mp4</code></pre>
+              </div>
+              <p class="quick-task-note">Choose where to start and how much to keep.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section aria-labelledby="get-heading" id="get-ffmpeg" class="get-started">
         <div class="wrap">
           <h2 id="get-heading">Get FFmpeg</h2>
@@ -62,7 +130,7 @@
               <p>
                 Most Linux distributions package it. On Debian or Ubuntu:
               </p>
-              <pre><code>sudo apt install ffmpeg</code></pre>
+              <pre tabindex="0"><code>sudo apt install ffmpeg</code></pre>
             </div>
             <div class="card">
               <span class="tag">Windows / macOS</span>
@@ -78,7 +146,7 @@
               <span class="tag">From source</span>
               <h3>Build it yourself</h3>
               <p>The canonical source, straight from the project's own git server:</p>
-              <pre><code>git clone https://git.ffmpeg.org/ffmpeg.git</code></pre>
+              <pre tabindex="0"><code>git clone https://git.ffmpeg.org/ffmpeg.git</code></pre>
             </div>
           </div>
         </div>
@@ -193,5 +261,6 @@
         </nav>
       </div>
     </footer>
+    <script type="module" src="./quick-tasks.ts"></script>
   </body>
 </html>
