@@ -207,6 +207,12 @@ h3 {
   color: var(--color-text-muted);
 }
 
+/* get started — the primary action, right after the hero */
+
+.get-started {
+  background: var(--color-surface);
+}
+
 /* audience cards */
 
 .card-grid {
